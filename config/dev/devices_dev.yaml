@@ -1,0 +1,58 @@
+devices:
+  watch_s10:
+    name: "Apple Watch Series 10 (46mm)"
+    udid: "00008310-001A2B3C4D5E6F00"
+    os_version: "watchOS 11.2"
+    architecture: "arm64_32"
+    simulated: true
+  watch_ultra2:
+    name: "Apple Watch Ultra 2"
+    udid: "00008310-009F8E7D6C5B4A00"
+    os_version: "watchOS 11.2"
+    architecture: "arm64_32"
+    simulated: true
+#why .yaml but not json or other files
+#1.yaml file allows comments, whereas json doesnt you explicitly need to add one more key comments for adding any comments.This team needs to add comments for better understanding
+#2.json doesnt allow DRY - i can reuse like the below and i can use that in all my below
+#base_watch: &default_watch
+#  os: watchOS 11.1
+#  sensors: [accelerometer, gyroscope, ppg_optical]
+#  max_ram_mb: 45
+#devices:
+# watch_s10:
+#    <<: *default_watch
+#    chip: S10
+#
+#  watch_ultra2:
+#    <<: *default_watch
+#    chip: S9
+#    max_ram_mb: 60  # Override only the RAM budget
+#3.yaml for small tests, comments, human readable
+#4.json for api payloads, structured data, medium sized nested fixtures
+#5.paraquet / .csv high frequency sensor logs - yaml parsing slow on large files, Parquet compresses columns and loads in milliseconds
+#6.Access yaml files like a normal python dictionary.
+#import yaml
+#from pathlib import Path
+#
+## 1. Point to the YAML file
+#yaml_path = Path("config/thresholds_dev.yaml")
+#
+## 2. Open and parse it into a Python dictionary
+#with open(yaml_path, "r") as file:
+#    config = yaml.safe_load(file)
+#
+## 3. Access values just like a normal Python dictionary!
+#max_error = config["calorie_algorithm"]["max_mape_percent"]
+#ram_limit = config["calorie_algorithm"]["max_ram_mb"]
+#first_sensor = config["calorie_algorithm"]["sensors"][0]
+#
+#print(f"Max Error: {max_error}%")      # Output: Max Error: 5.0%
+#print(f"RAM Limit: {ram_limit} MB")    # Output: RAM Limit: 45 MB
+#print(f"Sensor 1: {first_sensor}")     # Output: Sensor 1: accelerometer
+#7.this is how you manually read yaml files
+#calorie_algorithm:          # <-- Key (becomes a Python dict key)
+#  max_mape_percent: 5.0     # <-- Key: Value (float)
+#  max_ram_mb: 45            # <-- Key: Value (int)
+#  sensors:                  # <-- Key (value is a list)
+#    - accelerometer         # <-- List item (becomes a Python list element)
+#    - gyroscope

@@ -1,0 +1,40 @@
+{
+  "dataset_id": "hiit_workout_02",
+  "activity_type": "hiit",
+  "duration_minutes": 20,
+  "user_profile": {
+    "age": 28,
+    "weight_kg": 64.0,
+    "resting_hr": 60
+  },
+  "sensor_frames": [
+    {
+      "timestamp_s": 0,
+      "hr_bpm": 125,
+      "accel_mag_g": 1.8,
+      "cadence_spm": 140
+    },
+    {
+      "timestamp_s": 400,
+      "hr_bpm": 172,
+      "accel_mag_g": 2.9,
+      "cadence_spm": 182
+    },
+    {
+      "timestamp_s": 800,
+      "hr_bpm": 138,
+      "accel_mag_g": 1.2,
+      "cadence_spm": 95
+    },
+    {
+      "timestamp_s": 1200,
+      "hr_bpm": 176,
+      "accel_mag_g": 2.95,
+      "cadence_spm": 185
+    }
+  ],
+  "ground_truth": {
+    "active_calories_kcal": 240.0,
+    "vo2_max_ml_kg_min": 46.5
+  }
+}

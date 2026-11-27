@@ -1,0 +1,40 @@
+{
+  "dataset_id": "running_vo2_01",
+  "activity_type": "outdoor_run",
+  "duration_minutes": 30,
+  "user_profile": {
+    "age": 32,
+    "weight_kg": 70.0,
+    "resting_hr": 56
+  },
+  "sensor_frames": [
+    {
+      "timestamp_s": 0,
+      "hr_bpm": 118,
+      "accel_mag_g": 1.45,
+      "cadence_spm": 164
+    },
+    {
+      "timestamp_s": 600,
+      "hr_bpm": 152,
+      "accel_mag_g": 2.35,
+      "cadence_spm": 174
+    },
+    {
+      "timestamp_s": 1200,
+      "hr_bpm": 161,
+      "accel_mag_g": 2.48,
+      "cadence_spm": 176
+    },
+    {
+      "timestamp_s": 1800,
+      "hr_bpm": 158,
+      "accel_mag_g": 2.4,
+      "cadence_spm": 175
+    }
+  ],
+  "ground_truth": {
+    "active_calories_kcal": 342.0,
+    "vo2_max_ml_kg_min": 48.5
+  }
+}

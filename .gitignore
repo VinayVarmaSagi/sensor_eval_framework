@@ -1,0 +1,17 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest & IDE files
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+
+# Generated test artifacts & temporary worker reports
+reports/artifacts/
+reports/eval_summary*.json
+reports/*.tmp
